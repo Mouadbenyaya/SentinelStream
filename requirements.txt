@@ -1,0 +1,35 @@
+# ============================================
+# SentinelStream - Dependencies
+# ============================================
+
+# --- Data Ingestion ---
+praw>=7.7.0                  # Reddit API wrapper
+tweepy>=4.14.0               # Twitter/X API wrapper
+aiohttp>=3.9.0               # Async HTTP client
+
+# --- NLP & Preprocessing ---
+spacy>=3.7.0                 # NLP pipeline (lemmatization)
+nltk>=3.8.0                  # Stopwords, tokenization
+vaderSentiment>=3.3.2        # VADER sentiment analyzer
+
+# --- Transformer Model ---
+transformers>=4.36.0         # HuggingFace transformers
+torch>=2.1.0                 # PyTorch backend
+scipy>=1.11.0                # Softmax for transformer output
+
+# --- Data & Analytics ---
+pandas>=2.1.0                # Data manipulation
+numpy>=1.24.0                # Numerical computing
+
+# --- Dashboard & Visualization ---
+streamlit>=1.29.0            # Dashboard framework
+plotly>=5.18.0               # Interactive charts
+wordcloud>=1.9.0             # Word cloud generation
+matplotlib>=3.8.0            # Matplotlib backend for wordcloud
+
+# --- Configuration ---
+python-dotenv>=1.0.0         # Environment variable management
+
+# --- Testing ---
+pytest>=7.4.0                # Test framework
+pytest-asyncio>=0.23.0       # Async test support
