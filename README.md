@@ -8,7 +8,7 @@
 [![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-ff4b4b?style=for-the-badge&logo=streamlit&logoColor=white)](https://streamlit.io)
 [![NLP](https://img.shields.io/badge/NLP-VADER%20%2B%20RoBERTa-00d2ff?style=for-the-badge)](https://huggingface.co)
 
-*Master's Level Project — M2 Data Science & Artificial Intelligence*
+
 
 </div>
 
