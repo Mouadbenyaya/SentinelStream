@@ -376,6 +376,6 @@ SentinelStream/
 
 <div align="center">
 
-**Built with ❤️ for M2 Data Science & AI**
+
 
 </div>
