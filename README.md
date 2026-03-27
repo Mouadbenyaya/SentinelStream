@@ -1,4 +1,4 @@
-# 🛡️ SentinelStream — Real-Time Sentiment Intelligence Platform
+# 🛡️ SentinelStream - Real-Time Sentiment Intelligence Platform
 
 <div align="center">
 
